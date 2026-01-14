@@ -1,0 +1,61 @@
+body {
+    background: #ccc;
+    font-family: "Pyidaungsu", "Arial", sans-serif;
+}
+
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    background: #fff;
+    margin: 20px auto;
+    padding: 25mm;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    text-align: center;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.body p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.signature {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.signature div {
+    text-align: center;
+    width: 40%;
+}
+
+.controls {
+    text-align: center;
+    margin: 20px;
+}
+
+@media print {
+    body {
+        background: none;
+    }
+
+    .controls {
+        display: none;
+    }
+
+    .page {
+        box-shadow: none;
+        margin: 0;
+    }
+}

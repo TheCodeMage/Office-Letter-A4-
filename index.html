@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Office Letter (A4)</title>
+    <link rel="stylesheet" href="css/a4.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Header -->
+        <div class="header">
+            <h2 contenteditable="true">INTERNET SERVICE TERMINATION LETTER</h2>
+            <p contenteditable="true">
+                Company Name<br>
+                Address Line 1<br>
+                Phone: 09xxxxxxxx
+            </p>
+        </div>
+
+        <hr>
+
+        <!-- Date -->
+        <p class="right" contenteditable="true">
+            Date: 13 January 2026
+        </p>
+
+        <!-- Title -->
+        <h3 class="center" contenteditable="true">
+            Subject: Internet Service Termination Confirmation
+        </h3>
+
+        <!-- Body -->
+        <div class="body">
+            <p contenteditable="true">
+                This letter is to confirm that all internet service equipment installed
+                at the customer premises has been successfully removed and the service
+                has been officially terminated by both parties.
+            </p>
+
+            <p contenteditable="true">
+                Termination Date: 13 January 2026<br>
+                Location: _______________________
+            </p>
+
+            <p contenteditable="true">
+                This document is signed by both parties as an official confirmation.
+            </p>
+        </div>
+
+        <!-- Signature -->
+        <div class="signature">
+            <div>
+                <p>__________________________</p>
+                <p contenteditable="true">Service Provider</p>
+            </div>
+            <div>
+                <p>__________________________</p>
+                <p contenteditable="true">Customer</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button onclick="window.print()">Print</button>
+        <button onclick="toggleEdit()">Lock / Unlock Edit</button>
+    </div>
+
+    <script src="js/edit.js"></script>
+</body>
+
+</html>
